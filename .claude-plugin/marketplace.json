@@ -1,0 +1,13 @@
+{
+  "name": "orleu-design-system",
+  "owner": {
+    "name": "baha-junior"
+  },
+  "plugins": [
+    {
+      "name": "orleu",
+      "source": "./plugins/orleu",
+      "description": "Өрлеу Mobile design system for Figma: components, tokens, icons and layout rules for the online-courses mobile app."
+    }
+  ]
+}
