@@ -1,0 +1,9 @@
+{
+  "name": "orleu",
+  "version": "1.0.0",
+  "description": "Өрлеу Mobile design system skill: build and review mobile screens in Figma using the system's components, tokens and icons.",
+  "author": {
+    "name": "baha-junior"
+  },
+  "keywords": ["figma", "design-system", "mobile", "ui-kit"]
+}
